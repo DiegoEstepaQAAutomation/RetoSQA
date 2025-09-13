@@ -1,0 +1,32 @@
+{
+  "name": "floristeria-e2e-tests",
+  "version": "1.0.0",
+  "description": "E2E tests for Floristeria Mundo Flor using Playwright + TypeScript",
+  "main": "index.js",
+  "private": "true",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:report": "npx playwright show-report",
+    "test:ui": "npx playwright test --ui"
+  },
+  "keywords": [
+    "playwright",
+    "e2e",
+    "typescript",
+    "testing"
+  ],
+  "author": "Diego Estepa",
+  "license": "All Rights Reserved",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.3.1"
+  },
+  "dependencies": {
+    "playwright": "^1.55.0",
+    "playwright-core": "^1.55.0",
+    "undici-types": "^7.10.0"
+  }
+}
